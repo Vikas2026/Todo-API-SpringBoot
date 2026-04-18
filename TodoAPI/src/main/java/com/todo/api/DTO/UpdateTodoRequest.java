@@ -1,4 +1,4 @@
-package DTO;
+package com.todo.api.DTO;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 import com.todo.api.Enum.Status;
